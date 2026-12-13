@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:55:31.319Z",
+  "updatedAt": "2026-12-13T09:43:44.548Z",
   "asOf": "2026-12-11",
   "spx": {
     "open": 7035.73,
@@ -38,7 +38,7 @@
     "percentileAll": 89.48,
     "percentileWindow": "10y",
     "spyPe": 21.58,
-    "qqqPe": 24.56,
+    "qqqPe": 24.62,
     "cape": 36.44
   },
   "history": {
@@ -7999,7 +7999,7 @@
       },
       {
         "date": "2026-12-11",
-        "value": 24.56
+        "value": 24.62
       }
     ]
   },
